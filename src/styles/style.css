@@ -150,3 +150,96 @@ main nav {
     font-size: var(--font-size-h3);
     font-weight: 400;
 }
+.section-movies{
+    background-color: var(--color-gray);
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+}
+.section-movies-container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.section-movies-container h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400px;
+}
+.section-movies-container h2 span{
+    color: var(--color-brand)
+}
+
+.container-movies{
+    display: grid;
+    grid-template-columns: repeat(6,max-content);
+    gap: 20px;
+}
+.section-differentiators{
+    background-color: var(--color-black);
+    display: flex;
+    justify-content: center;
+    padding: 60px 0px;
+
+}
+.section-differentiators > div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.differentiators-content h2{
+    color: var(--color-foreground);
+    font-size: var(--font-size-h2);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+.differentiators-content h2 spam{
+    color: var(--color-brand);
+
+}
+.differentiators-content p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    width: 321px;
+}
+
+.differentiators-cards {
+    background-color: var(--color-gray);
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+   
+    border-radius: 5px;
+    gap: 10px;
+    padding: 30px;
+
+}
+.differentiators-cards h3{
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 400px;
+}
+.differentiators-cards p{
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: 400px;
+    width: 214px;
+    text-align: center;
+}
+
+.differentiators-container{
+    display: flex;
+     grid-template-columns: repeat(4,max-content);
+     gap: 20px;
+}
+footer{
+    padding: 60px;
+    background-color: black;
+    color: var(--color-foreground);
+    font-family: var(--font-title);
+    font-size: var(--font-size-body);
+}
